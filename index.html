@@ -174,11 +174,70 @@ nav{border-block:1px solid var(--line);gap:6px 22px}nav button,.plain{background
 h1,h2,h3,p{margin:0 0 16px}h1,h2{font:normal clamp(2.1rem,5vw,3.8125rem)/1.05 var(--font-editorial);letter-spacing:-.045em}h2{font-size:clamp(1.65rem,3vw,2.4375rem)}h3{font:650 var(--text-md)/1.25 var(--font-display);letter-spacing:-.02em}p{max-width:65ch}.lede{color:var(--muted);font-size:var(--text-md)}main{padding:42px 0;min-height:65vh}.grid{display:grid;grid-template-columns:1.32fr 1fr;gap:5%;align-items:start}.grid>*{min-width:0}.hero{margin-top:24px}.bar:has(h1){margin-bottom:16px}.bar h1{margin:0}.big{font:normal clamp(2.4rem,6vw,4.75rem)/1.08 var(--font-display);letter-spacing:-.065em}.metrics{display:flex;gap:22px;flex-wrap:wrap;border-top:1px solid var(--line);margin:22px 0 32px;padding-top:16px}.metrics b{font-size:var(--text-lg);display:block}.chart{margin-block:20px}.rank{display:grid;grid-template-columns:minmax(0,1fr) 38% 46px;align-items:center;gap:12px;width:100%;border:0;border-radius:0;border-bottom:1px solid var(--line);text-align:left;padding:8px 0;font-size:var(--text-sm)}.rank span{font-weight:500}.rank b{text-align:right}.track{display:block;background:var(--accent-subtle);height:10px}.track i{display:block;height:100%;background:var(--accent)}.compare .track{height:18px}.compare .track i{height:8px}.compare .track i+i{background:var(--muted);margin-top:2px}.compare .rank{grid-template-columns:1fr 35% 84px}
 .receipt{background:var(--bg-subtle);padding:clamp(16px,3vw,32px);border-top:5px solid var(--accent);position:relative}.receipt:after{content:"";position:absolute;top:100%;left:0;width:100%;height:10px;background:linear-gradient(135deg,var(--bg-subtle) 50%,transparent 51%) 0 0/18px 10px,linear-gradient(225deg,var(--bg-subtle) 50%,transparent 51%) 0 0/18px 10px}.receipt h2{margin-top:16px}.total{border-top:1px dashed var(--border-strong);padding:12px 0;gap:5px}.total b{margin-left:auto}.receipt .total:last-of-type{font-size:var(--text-md)}.split .layer{animation:lift var(--dur-base) var(--ease-enter) both;animation-delay:calc(var(--i)*45ms)}@keyframes lift{from{opacity:0;transform:translateY(-12px)}}.notice{border-left:3px solid var(--accent);padding:12px 16px;margin:20px 0;background:var(--bg-subtle)}.gap{margin-top:36px}label{display:grid;gap:5px;color:var(--muted);font-size:var(--text-sm);font-weight:600;flex:1 1 130px}label>*{color:var(--ink);font-size:var(--text-base);font-weight:400;width:100%}.filters{align-items:end;margin:20px 0}.wide{flex:2 1 260px}details{border-top:1px solid var(--line);padding:10px 0}summary{padding:10px 0}summary span{float:right;margin-left:10px}details p{margin-top:8px}.list small{display:block;margin-top:5px}.list summary{font-size:var(--text-base)}.list .receipt{max-width:520px;margin:10px auto 28px}.neg{color:var(--fg-negative)}footer{border-top:1px solid var(--line);padding:18px 0 36px}a{color:var(--accent)}.steps{counter-reset:step}.steps p{display:flex;gap:12px}.steps p:before{counter-increment:step;content:counter(step);display:grid;place-items:center;flex:none;width:28px;height:28px;background:var(--accent-base);color:var(--fg-on-accent);border-radius:50%}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}#message{white-space:pre-wrap;font-weight:600}.small{font-size:var(--text-sm)}[hidden]{display:none!important}
 @media(max-width:790px){.grid{grid-template-columns:1fr;gap:32px}main{padding-top:24px}header{gap:8px}.flag{order:3;width:100%}nav{gap:0 16px}nav button{padding:8px 0}.metrics{gap:14px}.metrics b{font-size:var(--text-md)}.lede{font-size:var(--text-base)}.rank{grid-template-columns:1fr 28% 40px}.compare .rank{grid-template-columns:1fr 24% 78px}.logo{font-size:var(--text-base)}header button{font-size:var(--text-sm)}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;transform:none!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
 .intro{padding:clamp(18px,2vw,32px) 0 18px}.intro h1{margin-top:12px}.paths,.cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:16px}.paths{grid-template-columns:repeat(5,1fr);gap:0;margin:24px 0 16px;border-block:1px solid var(--line)}
 .paths button{display:grid;text-align:left;border:0;border-radius:0;padding:22px 12px;background:transparent;gap:12px}.paths button:hover,.offer:hover{background:var(--bg-subtle)}.paths small{color:var(--accent)}.paths strong{font:normal clamp(20px,1.85vw,30px)/1.1 var(--font-editorial)}.sheet,.day,.offer{padding:20px 0;border-top:1px solid var(--line);margin:20px 0}.offer{padding:18px;background:var(--bg-subtle);display:grid;align-content:start;gap:12px}.offer p,.day p{margin:4px 0}.cells label,.sheet label{display:block;margin:6px 0}.cells input,.cells select,#item{width:100%;display:block;min-width:0}.cells>*,.paths>*,.day{min-width:0;overflow-wrap:anywhere}.day .cells{margin:12px 0}.day details,.sheet details{margin:12px 0}input[type=checkbox]{width:18px;height:18px;vertical-align:middle;min-height:0}pre,.brief{white-space:pre-wrap;overflow-wrap:anywhere}.brief{border-left:3px solid var(--accent);padding-left:16px}#notice{color:var(--accent)}#choice .sheet{margin-top:42px}#tabs{display:flex;flex-wrap:wrap}#tabs button{min-height:44px}.intro+.bar{margin-top:16px}summary{cursor:pointer}
 @media(max-width:800px){.paths{grid-template-columns:repeat(2,1fr)}.paths button{padding:14px 4px}.paths button:last-child{grid-column:span 2}#tabs{gap:0 14px}#tabs button{padding:6px 0}.intro{padding-top:8px}.cells{gap:8px}}
+/* The five illustrated spines are also the case switcher. */
+::selection{background:#ffd5a7;color:#21211b}
+body{caret-color:var(--accent);scrollbar-color:var(--muted) var(--paper)}
+.wrap{width:min(1336px,93%)}
+main:has(.showcase){padding-top:30px}
+.stage{display:grid;grid-template-columns:1.25fr 1fr;align-items:stretch;gap:clamp(28px,4.5vw,76px)}
+.plates{display:flex;min-height:clamp(485px,41vw,580px);gap:4px;min-width:0}
+.plate{flex:0 0 46px;position:relative;overflow:hidden;background:var(--color);border:0;border-radius:2px;padding:0;color:#19241f;transition:flex-basis .42s cubic-bezier(.2,.82,.16,1),flex-grow .42s cubic-bezier(.2,.82,.16,1)}
+.plate:hover{background:var(--color);filter:saturate(1.22)}
+.plate[aria-pressed=true]{flex:1 1 10px}
+.plate span{position:absolute;top:18px;left:12px;z-index:1;writing-mode:vertical-rl;font:600 16px/22px var(--font-text);letter-spacing:.01em}
+.plate[aria-pressed=true] span{writing-mode:horizontal-tb;left:20px}
+.plate[aria-pressed=true] span:before{content:"●";font-size:12px;margin-right:8px}
+.plate:after{content:"+";position:absolute;left:0;bottom:12px;width:46px;font:24px var(--font-text)}
+.plate[aria-pressed=true]:after{display:none}
+.drawing{position:absolute;inset:42px 0 4px;display:grid;place-items:center;opacity:0;transition:opacity .16s}
+.drawing svg{width:100%;max-height:100%;display:block;overflow:visible}
+.plate[aria-pressed=true] .drawing{opacity:1;transition:opacity .32s .09s}
+.plate[aria-pressed=false] .drawing{display:none}
+#dialogue{align-self:center;padding:12px 0;min-width:0}
+#dialogue h1{font-size:clamp(36px,3.55vw,56px);letter-spacing:-.036em;line-height:1.07;text-wrap:balance;margin-bottom:26px}
+.answer{border-top:1px solid var(--line);padding-top:18px;animation:openAnswer .24s ease-out}
+@keyframes openAnswer{from{opacity:.55;clip-path:inset(0 0 10% 0)}to{opacity:1;clip-path:inset(0)}}
+.who,.footnote,.choices,.tickets,.dates{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.who,.footnote{justify-content:space-between;color:var(--muted);font-size:var(--text-sm)}
+.who span:first-child{font-weight:650;color:var(--accent)}
+.answer h2{font:650 clamp(22px,1.9vw,30px)/1.16 var(--font-display);letter-spacing:-.025em;margin:10px 0}
+.answer p{margin-bottom:14px;max-width:48ch;line-height:1.48}
+.terms,.answer details{font-size:var(--text-sm);color:var(--muted)}
+.choices{margin:20px 0 4px;gap:10px}
+.choices button{font-size:var(--text-sm);padding:12px 16px}
+.answer summary{padding:10px 0}
+.bill{display:grid;grid-template-columns:1fr auto;gap:6px 12px;font-size:var(--text-sm)}
+.bill>*:nth-last-child(-n+2){padding-top:8px;border-top:1px dashed var(--border-strong)}
+.dates,.tickets{gap:5px;margin:20px 0}
+.dates span,.tickets div{flex:1;background:var(--bg-subtle);text-align:center;padding:10px 0}
+.tickets b{display:block;font:600 20px var(--font-mono)}
+.dates .work{background:#bcaeeb;color:#241748;font-weight:bold}
+.footnote{padding:8px 0 28px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.footnote button{font-weight:600}
+h1,h2{letter-spacing:-.035em}
+@media(min-width:961px) and (max-width:1150px){.stage{grid-template-columns:1.1fr 1fr}.plate{flex-basis:44px}.choices button{padding:10px}.plates{min-height:470px}}
+@media(max-width:960px){
+.stage{grid-template-columns:1fr;gap:22px}.plates{min-height:0;height:clamp(240px,39vw,345px)}.drawing{inset:6px 0}.drawing svg{height:100%;position:absolute;inset:0}
+.plate[aria-pressed=true] span{writing-mode:vertical-rl;left:12px}
+#dialogue{padding:0}#dialogue h1{font-size:clamp(33px,5vw,44px);margin-bottom:18px}.answer p{max-width:65ch}.footnote{margin-top:18px}.wrap{width:92%}
+}
+@media(max-width:610px){
+header{padding:12px 0}.logo svg{width:26px;margin-right:4px}.logo{font-size:17px}header button{padding:6px 8px;font-size:13px}header .flex{gap:6px}.flag{font-size:12px}
+#tabs{flex-wrap:nowrap;overflow:auto;scrollbar-width:thin;gap:18px}#tabs button{white-space:nowrap;font-size:14px;flex-shrink:0}
+main:has(.showcase){padding-top:14px}.plates{display:grid;grid-template-columns:repeat(5,1fr);height:clamp(224px,63vw,300px);position:relative;align-items:end;gap:3px}
+.plate,.plate[aria-pressed=true]{position:static;overflow:visible;font-size:12px;height:44px;min-width:0;transition:none}
+.plate:after,.plate[aria-pressed=true] span:before{display:none}.plate span,.plate[aria-pressed=true] span{position:static;writing-mode:horizontal-tb;font-size:clamp(11px,3.25vw,15px);letter-spacing:0}
+.plate[aria-pressed=true] span{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.plate[aria-pressed=true] .drawing{display:block;position:absolute;inset:0 0 47px;background:var(--color);pointer-events:none;overflow:hidden;transition:none}
+.plate:active{transform:none}.drawing svg{width:100%;height:100%}
+.stage{gap:20px}#dialogue h1{font-size:clamp(28px,7.9vw,37px);margin-bottom:14px}.answer{padding-top:12px}.answer h2{margin:7px 0}.answer p{font-size:15px;margin:8px 0}.terms,.who,.footnote{font-size:13px}.choices{margin-top:14px;gap:6px}.choices button{font-size:13px;padding:9px}.footnote{gap:0;padding-bottom:14px}
+}
+@media(prefers-reduced-motion:reduce){.plate,.drawing,.answer{transition:none!important;animation:none!important}}
 </style></head><body><div class="wrap">
 <header><div class="logo"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" fill="none"/><path fill="currentColor" d="M31 8 23 23 9 32 17 17Z"/><circle cx="20" cy="20" r="2.6" fill="var(--bg-canvas)"/></svg>Cart Compass</div><span id="source" class="flag"></span><div class="flex"><button id="theme">Dark mode</button><button class="primary" id="import">Import</button></div></header>
 <nav aria-label="Workspace" id="tabs"></nav>
@@ -209,7 +268,7 @@ let k=(i<20?[0,2,1,0,3,0,5,4,2,1]:[4,3,6,5,7,4,2,6,0,1,5,7,3])[i%(i<20?10:13)];
 let [platform,shop,product,variant,subtotal]=examples[k],discount=[600,300,0,800,400][i%5],shipping=i%3?0:300,packing=platform===E?100:0;
 return {platform,shop,product,variant,subtotal,discount,shipping,packing,total:subtotal-discount+shipping+packing,qty:1,date:new Date(Date.UTC(2026,10,30-i*2)).toISOString().slice(0,10),status:i%22===9?'cancelled':i%19===11?'refunded':i===17?'pending':'completed',ref:i+1}})}
 let data=demo(),local=false,active=0,platform='All',recent=20;
-const tabs=['Home','My Profile','Order Explorer','Shopping Advisor','Playbook','Discover','Meal Planner','Orders & Returns'];
+const tabs=['Try the shopper','My Profile','Order Explorer','Shopping Advisor','Playbook','Discover','Meal Planner','Orders & Returns'];
 const by=p=>data.filter(r=>p==='All'||r.platform===p),done=()=>by(platform).filter(r=>r.status==='completed'&&!excluded.has(r.ref)),key=r=>JSON.stringify([r.platform,r.shop,r.product,r.variant,r.qty]),eligible=r=>r.product&&r.product.trim()&&!r.multi;
 function groups(rows,fn){let m=new Map;for(let r of rows){let k=fn(r);if(!m.has(k))m.set(k,[]);m.get(k).push(r)}return [...m.values()].sort((a,b)=>b.length-a.length)}
 const name=r=>r.product||'Product not listed',desc=r=>[name(r),r.variant,'×'+r.qty].filter(Boolean).join(' · ');
@@ -305,16 +364,101 @@ const dims=['Taste','Fit','Value','Lifestyle','Goals','Feedback'];
 let prefs,week,targets,stage,kind,ceiling,selected,returnStep,excluded,blocked;
 const cases=['Secret Santa','Office shirt','Dinner at home','Return a pair','Training week'];
 const actions=['Discover','Choose','Buy','Manage','Plan'];
-let need;function fresh(){need=['A colleague who sketches','A plain long sleeve under a sweater','Dinner at home'];
+let need;function fresh(){scene=2;step=0;revision=false;need=['A colleague who sketches','A plain long sleeve under a sweater','Dinner at home'];
  prefs=local&&!cfg.private?dims.map(()=>''):cfg.profile.slice();
  week=cfg.days.map((day,i)=>({day,train:cfg.train.includes(i),meals:cfg.menu.slice(i*2,i*2+2),other:['','','','']}));
  targets=cfg.targets.slice();stage=0;kind=0;ceiling='';selected=0;returnStep=0;excluded=new Set;blocked=new Set;
 }
 const btn=(text,n)=>'<button data-tab="'+n+'">'+text+'</button>';
 const inputs=(a,prefix,labels,type='text')=>a.map((x,i)=>'<label>'+labels[i]+'<input id="'+prefix+i+'" type="'+type+'" '+(type==='number'?'min="0" step="any"':'maxlength="240"')+' value="'+esc(x)+'"></label>').join('');
+// Original vector plates drawn for these five fictional shopping requests.
+function plate(i,alt){
+ const repeat=(n,f)=>Array.from({length:n},(_,k)=>f(k)).join('');
+ const leaf=(x,y,a,c)=>`<g transform="translate(${x} ${y}) rotate(${a})"><path fill="${c}" d="M0 0Q-36-39 0-81Q36-43 0 0"/><path d="M0-4V-64M0-22L-12-40M0-36L11-51" fill="none" stroke="#173932" stroke-width="2"/></g>`;
+ const bowl=()=>`<g transform="translate(214 228) rotate(-12)">
+ <ellipse cx="8" cy="20" rx="169" ry="168" fill="#903819" opacity=".32"/>
+ <circle r="175" fill="#ffefce"/><circle r="165" fill="none" stroke="#174e74" stroke-width="3"/><circle r="153" fill="#e7c69c"/><circle r="147" fill="#fff4dd"/>
+ ${repeat(200,k=>{let a=k*2.4,r=139*Math.sqrt(k/200);return `<ellipse transform="translate(${Math.cos(a)*r} ${Math.sin(a)*r}) rotate(${k*47})" rx="7" ry="3" fill="${['#e6d1a2','#efdfb9','#f8e9ca'][k%3]}"/>`})}
+ ${repeat(9,k=>leaf(-30,-26,k*19-124,k%2?'#407d43':'#75a649'))}
+ ${repeat(6,k=>`<g transform="translate(${50+k*12} ${-84+k*19}) rotate(50)"><ellipse rx="39" ry="24" fill="#20583a"/><ellipse rx="35" ry="20" fill="#b7d979"/><path d="M-25 0Q-4-21 24 0Q-4 21-25 0" fill="#e1ebb0"/><path d="M-14 0H15" stroke="#9dbc64" stroke-width="3" stroke-dasharray="3 5"/></g>`)}
+ ${alt?repeat(8,k=>`<g transform="translate(${-94+k%4*50} ${-22+Math.floor(k/4)*60}) rotate(${k*23})"><rect x="-24" y="-24" width="50" height="50" rx="7" fill="#c27329"/><rect x="-22" y="-26" width="46" height="44" rx="6" fill="#ffdd8c"/><path d="M-15-15H14M-15-7H15" stroke="#d79034" stroke-width="4"/></g>`):repeat(6,k=>`<g transform="translate(${-32+k*6} ${-43+k*24}) rotate(-17)"><path d="M-86 0Q-86-22-49-23L28-20Q77-15 78 5L67 17L-63 17Z" fill="#98431f"/><path d="M-85-4Q-78-22-38-24L41-19Q76-12 77 2L48 10H-59Z" fill="#efac5c"/><path d="M-75-6Q-57-20 31-14L57-4Q9 6-66 3Z" fill="#ffdf9d"/><path d="M-50-17L-35 4M-14-16L-2 5M20-14L35 2" stroke="#c77033" stroke-width="6"/></g>`)}
+ ${repeat(23,k=>`<ellipse transform="translate(${81+Math.sin(9*k)*34} ${69+Math.cos(5*k)*35}) rotate(${k*36})" rx="13" ry="8" fill="${k%2?'#518c38':'#93bf43'}" stroke="#35712f" stroke-width="1.5"/>`)}
+ ${repeat(26,k=>`<rect transform="translate(${Math.cos(k*5)*k*2} ${4+Math.sin(k*9)*k*2.7}) rotate(${k*71})" width="12" height="6" rx="2" fill="${['#216937','#d54a24','#519238'][k%3]}"/>`)}
+ </g><g transform="translate(385 23) rotate(18)"><path d="M0 0H13L9 400H4Z M26 0H39L32 400H27Z" fill="#542b20"/><path d="M0 21H13M26 21H39M0 28H13M26 28H39" stroke="#ffc563" stroke-width="3"/></g>`;
+ const gift=()=>`<g transform="rotate(-13 220 225)"><rect x="85" y="70" width="253" height="331" rx="9" fill="#4e2634" opacity=".25"/><rect x="73" y="55" width="253" height="330" rx="9" fill="#1e3a5f"/><rect x="79" y="49" width="249" height="327" rx="8" fill="#fff1c4"/><rect x="72" y="38" width="255" height="327" rx="9" fill="#284f80"/><path d="M96 39V363" stroke="#102f54" stroke-width="4"/><path fill="#f6d891" d="M142 94H267V169H142Z"/><path d="M161 118H247M170 135H238M182 148H227" stroke="#b98941" stroke-width="3"/><path fill="#a62123" d="M72 201H327V233H72ZM181 38H211V365H181Z"/><path d="M72 207H326M188 38V365" stroke="#ff7650" stroke-width="7"/><path d="M195 215C75 105 82 259 195 215C303 105 324 262 195 215M195 215L143 292M195 215L254 281" stroke="#f34730" stroke-width="20" fill="none"/><circle cx="195" cy="216" r="17" fill="#ad2f2d"/></g><g opacity="${alt?1:0}" transform="rotate(13 362 235)"><path d="M346 82H365V364L356 390L346 364Z" fill="#ffce58"/><path d="M347 82H365V110H347Z" fill="#ea684b"/><path d="M346 108H365" stroke="#253a55" stroke-width="11"/><path d="M352 380H360L356 391Z" fill="#252b42"/></g>`;
+ const shirt=()=>`<g transform="rotate(9 220 220)"><path d="M164 48Q220 61 276 48L362 89L430 257L361 290L318 211L334 392H106L122 211L79 290L10 257L78 89Z" fill="#2a4959" opacity=".25" transform="translate(3 10)"/><path d="M164 48Q220 61 276 48L362 89L430 257L361 290L318 211L334 392H106L122 211L79 290L10 257L78 89Z" fill="${alt?'#223b61':'#fbefcb'}"/><path d="M79 90L122 211L106 384M361 90L318 211L334 384M10 249L81 281M429 249L359 281M107 373H332" stroke="${alt?'#46648b':'#d5bc8c'}" stroke-width="6" fill="none"/><path d="M164 48Q217 66 276 48Q260 122 220 123Q171 117 164 48" fill="#9c845f"/><path d="M164 48Q220 173 276 48" fill="none" stroke="#d4b888" stroke-width="14"/><path d="M203 62H237V80H203Z" fill="#fff9dc"/><path d="M210 70H230" stroke="#254473" stroke-width="3"/><path d="M156 139V350M287 265V350" stroke="#a18d72" stroke-width="3" opacity=".28"/>${alt?'<path d="M163 45L220 115L169 146L140 61ZM277 45L220 115L271 146L300 61Z" fill="#456287"/><path stroke="#456287" stroke-width="9" d="M220 114V390"/>':''}</g>`;
+ const parcel=()=>`<path d="M36 160L203 73L393 139L392 317L224 400L36 324Z" fill="#77482c"/><path d="M36 154L224 219L224 393L36 318" fill="#c78a50"/><path d="M224 219L393 134V310L224 393Z" fill="#94572f"/><path d="M36 154L203 66L393 134L224 219Z" fill="#e9b679"/><path d="M108 117L143 98L329 166V234L293 252V185Z" fill="#efce95"/><path d="M127 185L294 99" stroke="#62432a" stroke-width="3"/><g transform="matrix(1 .35 0 1 61 190)"><rect width="125" height="96" rx="3" fill="#fff8e7"/><path d="M15 20H85M15 33H64" stroke="#1a352e" stroke-width="6"/>${repeat(19,k=>`<path d="M${15+5*k} 51v30" stroke="#1a352e" stroke-width="${1+k%4}"/>`)}</g><path d="M340 79Q244 3 146 52L155 11L84 89L191 102L159 77Q253 39 340 79" fill="#fff7dc"/>`;
+ const menu=()=>`<g transform="rotate(-9 220 220)"><rect x="53" y="69" width="331" height="292" fill="#252854"/><rect x="60" y="54" width="329" height="295" fill="#fff3d6"/><path fill="#d74229" d="M60 54H389V126H60Z"/>${repeat(7,k=>`<path d="M${91+k*44} 39v36" stroke="#252854" stroke-width="10" stroke-linecap="round"/>`)}${repeat(28,k=>`<rect x="${76+k%7*43}" y="${146+Math.floor(k/7)*46}" width="36" height="38" fill="${[2,5,9,12,15,16,18,22,25].includes(k)?'#f49865':'#e6d7b8'}"/>`)}<path d="M122 255l12 13 23-31" fill="none" stroke="#1b5044" stroke-width="8"/></g><circle cx="329" cy="306" r="86" fill="#e3532a"/><circle cx="328" cy="299" r="80" fill="#ff982f"/>${leaf(318,235,-55,'#287343')}${leaf(318,235,32,'#71903d')}<path d="M265 302Q268 268 289 261" fill="none" stroke="#ffd285" stroke-width="10" stroke-linecap="round"/>`;
+ return `<svg viewBox="0 0 440 440" aria-hidden="true" focusable="false"><defs><filter id="grain${i}"><feTurbulence type="fractalNoise" baseFrequency=".61" numOctaves="3" stitchTiles="stitch"/></filter></defs>${[gift,shirt,bowl,parcel,menu][i]()}<rect width="440" height="440" filter="url(#grain${i})" opacity=".13" style="mix-blend-mode:multiply"/></svg>`
+}
+const routes=['Gift','Style','Dinner','Returns','Meals'],colors=['#f4c46c','#9fc2db','#ff8b55','#b3c88d','#bcaeeb'];
+let scene=2,revision=false,step=0;
+function story(){
+ const i=scene,b=+revision;
+ const product=[
+ [['A5 grid notebook','Paper Field · 方格本','A5 · cloth cover',29,0,0,'No sizing guess. The grid helps with quick sketches and layouts. It arrives Thursday, a day before the exchange.'],['Sketch set','Paper Field · 速写套装','A5 + graphite pencil',41,4,0,'A pencil makes it ready to use. Same Thursday arrival, with ¥5 left in the gift budget.']],
+ [['Cotton crew','Stone Mill · 长袖圆领','Oat · M · 54 cm chest width',129,0,10,'Your last navy shirt measured 54 cm across. This matches it and skips the stiff collar you disliked.'],['Linen shirt','Loom Studio · 亚麻衬衫','Navy · M · 54 cm chest width',169,0,0,'You kept the navy M. Linen works alone at the office, but it creases more easily under a sweater.']],
+ [['Ginger chicken rice','Harbour Rice · 姜葱鸡饭','Regular · Home · 25–35 min',42,4,6,'You’ve ordered this before. It clears your protein goal and leaves ¥5 in your budget, including delivery.'],['Tofu & quinoa','Garden Wok · 豆腐藜麦','Regular · Home · 30–40 min',34,2,0,'A new kitchen fits the lower limit. You still get over 35 g of protein. Allow five more minutes for delivery.']]
+ ];
+ let question=[['“A Secret Santa gift for a colleague who sketches?”','“Can we include a pencil for under ¥50?”'],['“Find me a top that works under a sweater.”','“Something smarter for the office?”'],['“Dinner after the gym. 35 g of protein, under ¥45.”','“Keep the protein. Can we stay under ¥38?”'],['“Return the shirt and the shoes for me.”','“Which slip goes on each box?”'],['“Plan my lunches and dinners around training.”','“I moved Monday’s workout to Tuesday.”']][i][b];
+ let html='',lead='',more='',label='',back='',hint='',pic=['A blue notebook tied with a red bow and pencil','A long-sleeved top with a size label','A rice bowl with sliced chicken, greens and chopsticks','A parcel marked for return','A training calendar with an orange'][i];
+ if(i<3){
+  let [name,shop,variant,price,fees,discount,why]=product[i][b],total=price+fees-discount;
+  let history=demo().filter(r=>r.status==='completed'&&r.shop===['Paper Field','Loom Studio','Harbour Rice'][i]);
+  if(i===2){pic=b?'A tofu bowl with vegetables and chopsticks':pic;hint='~'+calc(b?2:0).map((n,k)=>n+[' kcal',' g protein',' g carbs',' g fat'][k]).join(' · ')+' · estimated portion'}
+  if(i===1)hint='Flat measurement · sample garment, not body size';
+  if(i===0)hint='For a colleague · kept out of your style profile';
+  label=[['Include a pencil','Notebook only'],['Make it smarter','Back to the crew'],['Keep it under ¥38','Back to chicken']][i][b];
+  lead=step===2?'Order confirmed in the demo':step===1?'Check the order':name;
+  html=step?`<p>${name} × 1 · ${shop}<br>${variant}</p><div class="bill"><span>Item</span><b>¥${price}</b><span>Packing & delivery</span><b>¥${fees}</b><span>Coupon</span><b>−¥${discount}</b><span>Delivered total</span><b>¥${total}</b></div>`:`<p>${why}</p><div class="terms">${variant}<br>${hint}</div>`;
+  more=step===2?`<p>Sample receipt CC-${i+1}${b} · ${i===2?'The kitchen accepted the order. Delivery is pending.':'The shop accepted the order. Dispatch is pending.'} Nothing was purchased.</p><button data-act="again">Start over</button>`:step===1?`<button class="primary" data-act="next">Simulate approval · ¥${total}</button><button class="plain" data-act="again">Go back</button>`:`<button class="primary" data-act="next">Review order · ¥${total}</button><button data-act="change">${label}</button>`;
+  back=`<details><summary>Why this choice?</summary><p>${shop}. ${[ 'Friday deadline, ¥50 maximum. Tea would miss the budget at ¥65.','The sample history contains '+history.length+' completed Loom Studio orders. A separate fit note confirms the width.','The sample history has '+history.length+' completed chicken bowls at a median of '+money(med(history.map(x=>x.total)))+'. Menu weights are assumptions. See Meal Planner for the ingredients and portion range.'][i]}</p></details>`;
+ }else if(i===3){
+  lead=['Two items, two parcels','Pickup booked','Ready for the courier','Refund received'][step];
+  html=[`<p>Both items are within the return window. No open claims. The courier can collect tomorrow from 10 to 12 at no charge.</p><div class="bill"><span>Shirt · too small</span><b>¥89</b><span>Shoes · too narrow</span><b>¥59</b></div>`,`<p>Both shops accepted the claims. Collection is booked for tomorrow, 10 to 12. Keep each slip with its own parcel.</p><p class="terms">Expected refund ¥148 · collection pending</p>`,`<div class="tickets"><div>Shirt · 衬衫<b>TEST-A</b></div><div>Shoes · 鞋<b>TEST-B</b></div></div><p>Sample pickup codes 取件码. These codes have no value outside the demo.</p>`,`<p>Both carrier scans and both credits match the sample receipts. ¥89 + ¥59 returned to the original payment method.</p><p class="terms">Keep both returned sizes out of future fit recommendations.</p>`][step];
+  more=`<button class="primary" data-act="${step===3?'again':'next'}">${['Simulate return & pickup','Show pickup slips','Simulate collection & refund','Restart return'][step]}</button>${step===2?'<button data-act="slips">Save slips</button>':''}`;
+ }else{
+  let weekCost=sum(week.flatMap(d=>d.meals.map(x=>recipes[x][1]))),days=week.map(d=>d.train);
+  if(b){days[0]=false;days[1]=true}
+  let next=week.map(d=>d.meals.slice());if(b)[next[0],next[1]]=[next[1],next[0]];
+  let m=next[b?1:0];
+  lead='14 meals · ¥'+weekCost;
+  html=`<p>${b?'I swapped Monday and Tuesday’s meals. The weekly cost stays the same.':'Here’s a starting week. The highlighted days are for training. Swap a dish or move the workout before you order.'}</p><div class="dates">${days.map((x,j)=>'<span class="'+(x?'work':'')+'">'+'MTWTFSS'[j]+'</span>').join('')}</div><p class="terms">${b?'Tuesday':'Monday'} · ${m.map(x=>recipes[x][0].split(' ')[0]).join(' + ')}<br>~${sum(m.map(x=>calc(x)[0]))} kcal · ${sum(m.map(x=>calc(x)[1]))} g protein for both meals</p>`;
+  more=`<button class="primary" data-act="plan">${b?'Apply & open week':'Open meal planner'}</button>${week[0].train&&!week[1].train?'<button data-act="change">'+(b?'Undo move':'Move Monday to Tuesday')+'</button>':''}`
+ }
+ const handoff=[
+ 'Find a Secret Santa gift for a colleague who sketches. Under ¥50 delivered by Friday. '+(b?'Include a pencil.':'Consider a grid notebook.')+' Keep gifts separate from my preferences.',
+ 'Find a '+(b?'navy linen shirt for the office':'plain long-sleeved crew to wear under a sweater')+'. Verify measurements against my best fitting top. Check return terms.',
+ 'Find a post-workout dinner on Ele.me with at least 35 g protein for under ¥'+(b?38:45)+' delivered. Verify my destination, include fees and ETA, and state the portion assumptions.',
+ 'Check my shirt and shoe returns. Match each item to its claim, check the pickup status and show verified pickup codes privately if already booked. Reconcile any credit against the receipt. Do not file or book anything.',
+ 'Plan seven lunches and seven dinners. My planned training days are '+week.map((d,j)=>(b&&j<2?j===1:d.train)?d.day:'').filter(Boolean).join(', ')+'. Check exclusions and goals first. Estimate portions, macros and prices and give substitutions. Do not place orders.'
+ ][i]+(i<3?' Compare two live offers. Stop before submission or payment.':'');
+ return `<h1>${question}</h1><section class="answer"><div class="who"><span>Cart Compass</span><span>${i===2||i===4?'Ele.me 饿了么':'Taobao 淘宝'}</span></div><h2>${lead}</h2>${html}<div class="choices">${more}</div>${back}<details class="handoff"><summary>Try this with your assistant</summary><p id="taskText">${esc(handoff)}</p><button data-act="task">Save request (.txt)</button></details></section>`
+}
 function home(){
+ if(scene===4&&(!week[0].train||week[1].train))revision=false;
  overview();
- $('view').insertAdjacentHTML('afterbegin','<section class="intro"><div class="tag">'+(cfg.private?'Private workspace · '+cfg.period:'Interactive demo · Taobao 淘宝 + Ele.me 饿了么')+'</div><h1>Your personal shopper</h1><p class="lede">Find a gift, choose a fit, order dinner, handle a return or plan the week. Try a case, then take the brief to your assistant.</p><div class="paths">'+cases.map((x,i)=>'<button data-case="'+i+'"><small>0'+(i+1)+' / '+actions[i]+'</small><strong>'+x+' ↗</strong></button>').join('')+'</div><p class="small">Practice only. No live prices, submissions or payments. Changes last until reload or a new import.</p>'+(cfg.private?'<p>'+cfg.links+'</p>':'')+'</section>');
+ if(local){view.insertAdjacentHTML('afterbegin','<div class="bar"><h1>Your orders</h1>'+btn('Review preferences',1)+'</div>');return}
+ let demoView=document.createElement('div');demoView.className='showcase';
+ demoView.innerHTML=`<div class="stage"><div class="plates" aria-label="Try a shopping request">${routes.map((x,i)=>`<button class="plate" data-scene="${i}" style="--color:${colors[i]}" aria-pressed="${scene===i}"><span>${x}</span><div class="drawing">${plate(i,i===scene&&revision)}</div></button>`).join('')}</div><article id="dialogue" aria-live="polite"></article></div><div class="footnote"><span>Interactive simulation · Fictional orders · AI illustrations</span><button class="plain" data-tab="4">Get the playbook ↗</button></div>`;
+ view.prepend(demoView);
+ function show(){
+  $('dialogue').innerHTML=story();
+  demoView.querySelectorAll('.plate').forEach((el,i)=>{el.setAttribute('aria-pressed',i===scene);if(i===scene)el.querySelector('.drawing').innerHTML=plate(i,revision)});
+ }
+ demoView.onclick=e=>{
+  let target=e.target.closest('button');if(!target)return;
+  let a=target.dataset.act;
+  if(target.dataset.scene!=null){scene=+target.dataset.scene;revision=false;step=0;show();return}
+  if(a==='change'){revision=!revision;step=0}
+  else if(a==='next'){step++;if(scene===3&&step===2)revision=true}
+  else if(a==='again'){if(step>1)revision=false;step=0}
+  else if(a==='task'){save('shopper-request.txt',$('taskText').textContent);return}
+  else if(a==='slips'){save('sample-pickup.txt','Fictional pickup · Shirt 衬衫 TEST-A\nFictional pickup · Shoes 鞋 TEST-B');return}
+  else if(a==='plan'){if(revision&&week[0].train&&!week[1].train){[week[0].meals,week[1].meals]=[week[1].meals,week[0].meals];week[0].train=false;week[1].train=true;revision=false}go(6);window.scrollTo(0,0);return}
+  else return;
+  show();let panel=$('dialogue');panel.querySelector('button').focus({preventScroll:true});if(panel.getBoundingClientRect().bottom>innerHeight||panel.getBoundingClientRect().top<0)panel.scrollIntoView({block:'nearest'})
+ };show()
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-case]');if(!b)return;kind=+b.dataset.case;stage=selected=0;ceiling='';go(kind===4?6:kind===3?7:5);window.scrollTo(0,0)});
 function memory(){
@@ -363,7 +507,7 @@ const food={"chicken":[165.0,31.02,0.0,3.57,171477],"rice":[130.0,2.69,28.17,0.2
  ['Salmon & greens 三文鱼西兰花',58,{salmon:130,broccoli:150,quinoa:130,oil:5}],
  ['Chicken avocado salad 鸡肉牛油果沙拉',45,{chicken:130,avocado:60,cucumber:120,quinoa:100,oil:5}]];
 const calc=idx=>units.map((_,j)=>Math.round(sum(Object.entries(recipes[idx][2]).map(([k,g])=>food[k][j]*g/100))));
-const format=a=>a.map((v,i)=>v+' '+units[i]).join(' · ');
+const format=a=>a.map((v,i)=>v+[' kcal',' g protein',' g carbs',' g fat'][i]).join(' · ');
 function plan(){
  view.innerHTML='<div class="tag">'+esc(cfg.period)+'</div><h1>Meal planner</h1><p class="lede">'+esc(prefs[4]||'Set your own goals in My Profile.')+'</p><p>'+esc(cfg.mealnote)+'</p><div class="sheet"><h3>Daily targets · optional</h3><div class="cells">'+inputs(targets,'goal',[...units,'Week budget ¥'],'number')+'</div><p>Lunch and dinner only. Enter breakfast, snacks and drinks under each day. Blank values are unknown. A goal is never an order.</p><details><summary>Choose eligible dishes</summary><p>Uncheck recipes to avoid them. Verify ingredients and allergens directly with each kitchen.</p>'+recipes.map(([x],i)=>'<label><input type="checkbox" data-food="'+i+'" '+(blocked.has(i)?'':'checked')+'> '+x+'</label>').join('')+'</details><button id="build">Rebuild week</button> <button id="weekfile">Save menu</button><p id="notice" role="status"></p>'+ ''+'</div><div id="total"></div><div id="calendar"></div><details class="sheet"><summary>How estimates work</summary><p>Low confidence for restaurant servings. Weights are edible grams. Rice, potato, quinoa, chicken, salmon, broccoli and edamame use cooked or prepared weights. Tuna, avocado, cucumber and tofu use raw weights. Ranges vary all portions by ±20% as a sensitivity check. Sauces, substitutions and extra oil can move results outside these ranges. Use verified merchant data first.</p><p>USDA FoodData Central · SR Legacy · per 100 g</p>'+Object.entries(food).map(([k,v])=>'<p>'+k+' · FDC '+v[4]+' · '+format(v.slice(0,4))+'</p>').join('')+'</details>';
  let allowed=()=>recipes.map((_,i)=>i).filter(i=>!blocked.has(i));

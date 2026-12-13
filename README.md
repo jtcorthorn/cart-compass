@@ -6,11 +6,12 @@ Make a useful request in plain language. Let an assistant compare real options, 
 
 ## Your first five minutes
 
-1. Open **Secret Santa**. Set a ¥50 limit, review the notebook and simulate the receipt. Try the office shirt or dinner with a different limit.
-2. Open **My Profile**. Correct the six notes. In **Orders & Returns**, exclude gifts and unsuitable purchases. Use **Order Explorer** to search and **Shopping Advisor** to compare checkout totals.
-3. In **Meal Planner**, select dishes, set a weekly budget and enter any known targets. Expand **Other intake** to include breakfast or snacks. Rebuild, swap a meal and prepare a search brief.
-4. Open **Return a pair** and follow the two parcels to settlement. The sample slips are deliberately invalid.
-5. Open **Playbook**, save the assistant instructions and give them to an assistant you trust. Add a specific request. For live work use an authorized signed-in browser and verify what the assistant can actually access.
+1. Choose **Dinner**. Compare the post-workout bowl with a lower budget. Review fees and approve a simulated order. Try **Gift**, **Style** and **Returns** to change a brief or save two fictional pickup slips.
+2. Choose **Meals** to move a training day and apply the swap to the editable planner. **Discover** accepts a custom brief and budget for fictional offers.
+3. Open **My Profile** to correct your notes and **Orders & Returns** to exclude gifts, search receipts and compare prices.
+4. In **Playbook**, download instructions for an assistant you trust and add your own request. Use an authorized browser for live work.
+
+The illustrated cases are scripted examples. The original AI-assisted SVG drawings are embedded in the HTML. After import, the home view opens on your local records instead. Reset the demo to revisit the guided stories.
 
 The HTML runs locally with 72 fictional orders, illustrative offers and deterministic matching. It contains no AI service or live marketplace connection. A saved brief is plain text. Review it before sharing. Reloading or replacing history clears your edits. Download the profile or menu to keep a private copy.
 
