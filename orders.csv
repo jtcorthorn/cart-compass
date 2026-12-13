@@ -1,0 +1,3 @@
+platform,order_key,date,status,shop,product,variant,quantity,total_cny,subtotal_cny,discount_cny,shipping_cny,packing_cny
+Ele.me,e1,,completed,Harbour Rice,Ginger chicken rice,Regular,1,40.00,42.00,6.00,3.00,1.00
+Taobao,t1,,completed,Loom Studio,Linen shirt,Navy / M,1,166.00,169.00,3.00,0,0

@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Cart Compass | Personal shopping intelligence</title>
+<style>
+
+:root {
+  color-scheme: light;
+  --c-neutral-0: #ffffff;
+  --c-neutral-50: #f8f9fa;
+  --c-neutral-100: #f1f3f5;
+  --c-neutral-200: #e6e8eb;
+  --c-neutral-300: #d4d8dd;
+  --c-neutral-400: #a8afb8;
+  --c-neutral-500: #7c848f;
+  --c-neutral-600: #5c636d;
+  --c-neutral-700: #424850;
+  --c-neutral-800: #2a2e34;
+  --c-neutral-900: #191c20;
+  --c-neutral-950: #0e1013;
+  --c-positive: #2f7d4f;
+  --c-caution: #805a00;
+  --c-negative: #b03a2e;
+  --c-info: #2c6ba0;
+  --fg-default: var(--c-neutral-900);
+  --fg-muted: var(--c-neutral-600);
+  --fg-subtle: var(--c-neutral-600);
+  --fg-on-accent: var(--c-neutral-0);
+  --fg-positive: var(--c-positive);
+  --fg-caution: var(--c-caution);
+  --fg-negative: var(--c-negative);
+  --fg-inverse: var(--c-neutral-0);
+  --fg-info: var(--c-info);
+  --bg-canvas: var(--c-neutral-0);
+  --bg-subtle: var(--c-neutral-50);
+  --bg-elevated: var(--c-neutral-0);
+  --bg-inverse: var(--c-neutral-900);
+  --border-default: var(--c-neutral-200);
+  --border-strong: var(--c-neutral-500);
+  --border-focus: var(--c-info);
+  --accent-base: var(--c-neutral-900);
+  --accent-hover: var(--c-neutral-800);
+  --accent-subtle: var(--c-neutral-100);
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --space-11: 160px;
+  --radius-none: 0px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+  --font-display: "Inter Tight", "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-text: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-prose: "Source Serif 4", "Georgia", serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+  --font-editorial: "Georgia", "Times New Roman", serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.5625rem;
+  --text-xl: 1.9375rem;
+  --text-2xl: 2.4375rem;
+  --text-3xl: 3.0625rem;
+  --text-4xl: 3.8125rem;
+  --text-5xl: 4.75rem;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --leading-tight: 1.05;
+  --leading-snug: 1.2;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+  --tracking-display: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-eyebrow: 0.14em;
+  --dur-instant: 80ms;
+  --dur-fast: 160ms;
+  --dur-base: 240ms;
+  --dur-slow: 420ms;
+  --dur-reveal: 700ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-spring: cubic-bezier(0.34, 1.26, 0.64, 1);
+  --shadow-sm: 0px 1px 2px 0px #0e101314;
+  --shadow-md: 0px 4px 12px -2px #0e10131f;
+  --shadow-lg: 0px 12px 32px -8px #0e101329;
+  --measure: 68ch;
+  --content-max: 1200px;
+  --wide-max: 1440px;
+  --gutter: 24px;
+  --reading: 58ch;
+  --sidebar: 240px;
+  --narrow: 720px;
+  --section-gap: clamp(48px, 8vw, 96px);
+  --page-gutter: clamp(16px, 4vw, 64px);
+  --stroke-hairline: 1px;
+  --stroke-focus: 2px;
+  --target-touch: 44px;
+  --control-padding-y: 12px;
+  --control-padding-x: 16px;
+  --layer-sticky: 10;
+  --layer-skip: 20;
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme=light]) {
+  color-scheme: dark;
+  --fg-default: var(--c-neutral-100);
+  --fg-muted: var(--c-neutral-400);
+  --fg-subtle: var(--c-neutral-400);
+  --fg-on-accent: var(--c-neutral-950);
+  --fg-inverse: var(--c-neutral-900);
+  --fg-positive: #8cdbad;
+  --fg-caution: #f0ce79;
+  --fg-negative: #ffaaa2;
+  --fg-info: #99c9ef;
+  --bg-canvas: var(--c-neutral-950);
+  --bg-subtle: var(--c-neutral-900);
+  --bg-elevated: var(--c-neutral-800);
+  --bg-inverse: var(--c-neutral-50);
+  --border-default: var(--c-neutral-700);
+  --border-strong: var(--c-neutral-500);
+  --border-focus: #99c9ef;
+  --accent-base: var(--c-neutral-100);
+  --accent-hover: var(--c-neutral-300);
+  --accent-subtle: var(--c-neutral-800);
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+}
+}
+:root[data-theme=dark] {
+  color-scheme: dark;
+  --fg-default: var(--c-neutral-100);
+  --fg-muted: var(--c-neutral-400);
+  --fg-subtle: var(--c-neutral-400);
+  --fg-on-accent: var(--c-neutral-950);
+  --fg-inverse: var(--c-neutral-900);
+  --fg-positive: #8cdbad;
+  --fg-caution: #f0ce79;
+  --fg-negative: #ffaaa2;
+  --fg-info: #99c9ef;
+  --bg-canvas: var(--c-neutral-950);
+  --bg-subtle: var(--c-neutral-900);
+  --bg-elevated: var(--c-neutral-800);
+  --bg-inverse: var(--c-neutral-50);
+  --border-default: var(--c-neutral-700);
+  --border-strong: var(--c-neutral-500);
+  --border-focus: #99c9ef;
+  --accent-base: var(--c-neutral-100);
+  --accent-hover: var(--c-neutral-300);
+  --accent-subtle: var(--c-neutral-800);
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+}
+
+
+*{box-sizing:border-box}body{--ink:var(--fg-default);--paper:var(--bg-canvas);--muted:var(--fg-muted);--line:var(--border-default);--accent:var(--fg-info);margin:0;background:var(--paper);color:var(--ink);font:var(--text-base)/1.55 var(--font-text);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.wrap{width:min(1160px,92%);margin:auto}header,nav,.flex,.bar,footer,.total{display:flex;align-items:center;gap:var(--space-3);flex-wrap:wrap}header,footer,.total,.bar{justify-content:space-between}header{padding:20px 0}.logo{font:700 var(--text-md) var(--font-display);letter-spacing:-.04em}.logo svg{vertical-align:middle;margin-right:8px;color:var(--accent)}.flag,.tag,small,footer{font-size:var(--text-sm);color:var(--muted)}.tag{font:600 var(--text-xs) var(--font-mono);text-transform:uppercase;letter-spacing:.09em;color:var(--accent)}
+button,input,select,.link{font:inherit;color:inherit;border:1px solid var(--border-strong);border-radius:6px;background:var(--paper);padding:9px 13px;min-height:44px;max-width:100%;min-width:0}button,.link,summary{cursor:pointer;font-weight:600}button,.link{transition:background var(--dur-fast) var(--ease-standard),transform var(--dur-fast)}.link{text-decoration:none}button:hover,.link:hover,summary:hover{background:var(--accent-subtle)}button:active,.link:active,summary:active{transform:translateY(1px)}:focus-visible{outline:3px solid var(--border-focus);outline-offset:3px}.primary{background:var(--accent-base);color:var(--fg-on-accent);border-color:var(--accent-base)}.primary:hover{background:var(--accent-hover)}button:disabled{opacity:.55;cursor:default}
+nav{border-block:1px solid var(--line);gap:6px 22px}nav button,.plain{background:none;border:0;border-radius:0;padding:12px 0;color:var(--muted);font-size:var(--text-sm)}nav button{border-bottom:3px solid transparent}nav [aria-current]{color:var(--ink);border-color:var(--accent)}.plain{color:var(--accent);text-decoration:underline;text-underline-offset:4px;text-align:left}
+h1,h2,h3,p{margin:0 0 16px}h1,h2{font:normal clamp(2.1rem,5vw,3.8125rem)/1.05 var(--font-editorial);letter-spacing:-.045em}h2{font-size:clamp(1.65rem,3vw,2.4375rem)}h3{font:650 var(--text-md)/1.25 var(--font-display);letter-spacing:-.02em}p{max-width:65ch}.lede{color:var(--muted);font-size:var(--text-md)}main{padding:42px 0;min-height:65vh}.grid{display:grid;grid-template-columns:1.32fr 1fr;gap:5%;align-items:start}.grid>*{min-width:0}.hero{margin-top:24px}.bar:has(h1){margin-bottom:16px}.bar h1{margin:0}.big{font:normal clamp(2.4rem,6vw,4.75rem)/1.08 var(--font-display);letter-spacing:-.065em}.metrics{display:flex;gap:22px;flex-wrap:wrap;border-top:1px solid var(--line);margin:22px 0 32px;padding-top:16px}.metrics b{font-size:var(--text-lg);display:block}.chart{margin-block:20px}.rank{display:grid;grid-template-columns:minmax(0,1fr) 38% 46px;align-items:center;gap:12px;width:100%;border:0;border-radius:0;border-bottom:1px solid var(--line);text-align:left;padding:8px 0;font-size:var(--text-sm)}.rank span{font-weight:500}.rank b{text-align:right}.track{display:block;background:var(--accent-subtle);height:10px}.track i{display:block;height:100%;background:var(--accent)}.compare .track{height:18px}.compare .track i{height:8px}.compare .track i+i{background:var(--muted);margin-top:2px}.compare .rank{grid-template-columns:1fr 35% 84px}
+.receipt{background:var(--bg-subtle);padding:clamp(16px,3vw,32px);border-top:5px solid var(--accent);position:relative}.receipt:after{content:"";position:absolute;top:100%;left:0;width:100%;height:10px;background:linear-gradient(135deg,var(--bg-subtle) 50%,transparent 51%) 0 0/18px 10px,linear-gradient(225deg,var(--bg-subtle) 50%,transparent 51%) 0 0/18px 10px}.receipt h2{margin-top:16px}.total{border-top:1px dashed var(--border-strong);padding:12px 0;gap:5px}.total b{margin-left:auto}.receipt .total:last-of-type{font-size:var(--text-md)}.split .layer{animation:lift var(--dur-base) var(--ease-enter) both;animation-delay:calc(var(--i)*45ms)}@keyframes lift{from{opacity:0;transform:translateY(-12px)}}.notice{border-left:3px solid var(--accent);padding:12px 16px;margin:20px 0;background:var(--bg-subtle)}.gap{margin-top:36px}label{display:grid;gap:5px;color:var(--muted);font-size:var(--text-sm);font-weight:600;flex:1 1 130px}label>*{color:var(--ink);font-size:var(--text-base);font-weight:400;width:100%}.filters{align-items:end;margin:20px 0}.wide{flex:2 1 260px}details{border-top:1px solid var(--line);padding:10px 0}summary{padding:10px 0}summary span{float:right;margin-left:10px}details p{margin-top:8px}.list small{display:block;margin-top:5px}.list summary{font-size:var(--text-base)}.list .receipt{max-width:520px;margin:10px auto 28px}.neg{color:var(--fg-negative)}footer{border-top:1px solid var(--line);padding:18px 0 36px}a{color:var(--accent)}.steps{counter-reset:step}.steps p{display:flex;gap:12px}.steps p:before{counter-increment:step;content:counter(step);display:grid;place-items:center;flex:none;width:28px;height:28px;background:var(--accent-base);color:var(--fg-on-accent);border-radius:50%}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}#message{white-space:pre-wrap;font-weight:600}.small{font-size:var(--text-sm)}[hidden]{display:none!important}
+@media(max-width:790px){.grid{grid-template-columns:1fr;gap:32px}main{padding-top:24px}header{gap:8px}.flag{order:3;width:100%}nav{gap:0 16px}nav button{padding:8px 0}.metrics{gap:14px}.metrics b{font-size:var(--text-md)}.lede{font-size:var(--text-base)}.rank{grid-template-columns:1fr 28% 40px}.compare .rank{grid-template-columns:1fr 24% 78px}.logo{font-size:var(--text-base)}header button{font-size:var(--text-sm)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;transform:none!important}}
+</style></head><body><div class="wrap">
+<header><div class="logo"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2" fill="none"/><path fill="currentColor" d="M31 8 23 23 9 32 17 17Z"/><circle cx="20" cy="20" r="2.6" fill="var(--bg-canvas)"/></svg>Cart Compass</div><span id="source" class="flag"></span><div class="flex"><button id="theme">Dark mode</button><button class="primary" id="import">Import</button></div></header>
+<nav aria-label="Workspace" id="tabs"></nav>
+<main id="view" tabindex="-1"><h1>Cart Compass</h1><p>Explore your Taobao and Ele.me orders. Enable JavaScript for local analysis or read the <a href="PLAYBOOK.md">shopping playbook</a>.</p></main>
+<footer><span>Cart Compass · CNY · Runs on this device</span><div class="flex"><button class="plain" id="offline">Download offline app</button><a href="https://github.com/jtcorthorn/cart-compass" rel="noreferrer" target="_blank">GitHub ↗</a></div></footer>
+</div><script>
+'use strict';
+const original='<!doctype html>'+document.documentElement.outerHTML;
+const $=id=>document.getElementById(id),view=$('view'),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>n==null?'Unknown':'¥'+(n/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const sum=a=>a.reduce((s,v)=>s+v,0),med=a=>{let b=a.slice().sort((x,y)=>x-y);return b.length?Math.round((b[(b.length-1)>>1]+b[b.length>>1])/2):null};
+function save(name,data,type='text/plain'){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:type+';charset=utf-8'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+$('offline').onclick=()=>save('Cart-Compass.html',original,'text/html');
+function theme(d){document.documentElement.dataset.theme=d?'dark':'light';$('theme').textContent=d?'Light mode':'Dark mode'}
+theme(matchMedia('(prefers-color-scheme:dark)').matches);$('theme').onclick=()=>theme(document.documentElement.dataset.theme!=='dark');
+const T='Taobao',E='Ele.me',headers='platform,order_key,date,status,shop,product,variant,quantity,total_cny,subtotal_cny,discount_cny,shipping_cny,packing_cny';
+const examples=[
+[E,'Harbour Rice','Ginger chicken rice 姜葱鸡饭','Regular',4200],
+[T,'Loom Studio','Linen shirt 亚麻衬衫','Navy / M',16900],
+[E,'Juniper Bakery','Rye sourdough 黑麦面包','500 g',3800],
+[T,'Paper Field','Grid notebook 方格本','A5',2900],
+[E,'South Pier','Sesame noodles 麻酱面','Large',3200],
+[T,'Green Arbor','Jasmine tea 茉莉花茶','100 g',6500],
+[E,'Pear Orchard','Pears 香梨','1 kg',2700],
+[T,'Hill Supply','Desk lamp 台灯','Warm white',12900]];
+function demo(){return Array.from({length:72},(_,i)=>{
+let k=(i<20?[0,2,1,0,3,0,5,4,2,1]:[4,3,6,5,7,4,2,6,0,1,5,7,3])[i%(i<20?10:13)];
+let [platform,shop,product,variant,subtotal]=examples[k],discount=[600,300,0,800,400][i%5],shipping=i%3?0:300,packing=platform===E?100:0;
+return {platform,shop,product,variant,subtotal,discount,shipping,packing,total:subtotal-discount+shipping+packing,qty:1,date:new Date(Date.UTC(2026,10,30-i*2)).toISOString().slice(0,10),status:i%22===9?'cancelled':i%19===11?'refunded':i===17?'pending':'completed',ref:i+1}})}
+let data=demo(),local=false,active=0,platform='All',recent=20;
+const tabs=['Overview','My Profile','Order Explorer','Shopping Advisor','Import & Guide'];
+const by=p=>data.filter(r=>p==='All'||r.platform===p),done=()=>by(platform).filter(r=>r.status==='completed'),key=r=>JSON.stringify([r.platform,r.shop,r.product,r.variant,r.qty]),eligible=r=>r.product&&r.product.trim()&&!r.multi;
+function groups(rows,fn){let m=new Map;for(let r of rows){let k=fn(r);if(!m.has(k))m.set(k,[]);m.get(k).push(r)}return [...m.values()].sort((a,b)=>b.length-a.length)}
+const name=r=>r.product||'Product not listed',desc=r=>[name(r),r.variant,'×'+r.qty].filter(Boolean).join(' · ');
+const metric=(v,t)=>'<div><b>'+esc(v)+'</b><small>'+t+'</small></div>';
+const options=(a,x)=>a.map(v=>'<option '+(v==x?'selected':'')+'>'+esc(v)+'</option>').join('');
+function head(title){return '<div class="bar"><h1>'+title+'</h1><select aria-label="Platform" id="platform">'+options(['All',T,E],platform)+'</select></div>'}
+function chart(rows,fn,label,limit=6){let g=groups(rows,fn);return '<div class="chart">'+g.slice(0,limit).map(a=>'<button class="rank" data-shop="'+esc(a[0].shop)+'"><span>'+esc(label(a[0]))+'</span><i class="track"><i style="width:'+a.length/g[0].length*100+'%"></i></i><b>'+a.length+'</b></button>').join('')+'</div>'}
+function receipt(r){
+let parts=[['Items',r.subtotal],['Discounts',r.discount==null?null:-r.discount],['Packing',r.packing],['Delivery',r.shipping]].filter(a=>a[1]!=null);
+return '<section class="receipt"><div class="tag">'+esc(r.platform)+' / '+esc(r.status)+'</div><h2>'+esc(r.shop)+'</h2><p>'+esc(desc(r))+'</p><small>'+esc(r.date||'Date unavailable')+' · #'+r.ref+'</small><div class="split">'+parts.map(([k,v],i)=>'<div class="total layer" style="--i:'+i+'">'+k+'<b>'+money(v)+'</b></div>').join('')+'</div>'+(parts.length<4?'<p class="small">Only reported charges are shown.</p>':'')+'<div class="total">Order total<b>'+money(r.total)+'</b></div></section>'}
+function overview(){
+let d=done(),n=d.length,all=by(platform),dts=d.map(r=>r.date).filter(Boolean).sort(),months=groups(d.filter(r=>r.date),r=>r.date.slice(0,7)).sort((a,b)=>b[0].date.localeCompare(a[0].date)).slice(0,6);
+view.innerHTML=head('Your shopping history')+'<p class="lede">See what you buy again and what a good price looks like.</p><div class="grid hero"><section><div class="tag">Completed order totals</div><div class="big">'+money(sum(d.map(r=>r.total)))+'</div><div class="metrics">'+metric(n,'Completed')+metric(money(med(d.map(r=>r.total))),'Median order')+metric(new Set(d.map(r=>r.shop)).size,'Shops')+metric(all.length-n,'Excluded')+'</div><h3>Most visited shops</h3><small>Completed orders · Select a shop to see its history.</small>'+chart(d,r=>r.shop,r=>r.shop)+'</section><aside id="sample"></aside></div><div class="gap"><h2>Order rhythm</h2><p>'+ (dts.length?dts[0]+' to '+dts.at(-1)+' · '+dts.length+' dated orders. Latest six active months.':'Dates unavailable. Use list position to compare recent orders.')+'</p>'+months.map(a=>'<div class="total">'+a[0].date.slice(0,7)+' · '+a.length+' orders<i class="track" style="width:40%"><i style="width:'+100*a.length/Math.max(...months.map(m=>m.length))+'%"></i></i><b>'+money(sum(a.map(r=>r.total)))+'</b></div>').join('')+'</div>';
+let i=0;function show(){if(!n){$('sample').textContent='No completed orders in this selection.';return}$('sample').innerHTML=receipt(d[i])+'<div class="bar gap"><button id="next">Next receipt →</button><button class="plain" id="compare">Compare a price</button></div>';$('next').onclick=()=>{i=(i+1)%n;show()};$('compare').onclick=()=>go(3,d[i])}show()}
+function profile(){
+const d=done(),a=d.slice(0,recent),b=d.slice(recent,recent*2),repeats=groups(d.filter(eligible),key).filter(g=>g.length>=2),top=groups(a,r=>r.shop).slice(0,6),count=(g,r)=>g.filter(x=>x.shop===r.shop).length;
+const note='Recent means the first '+a.length+' completed orders in the current sequence. Previous covers the next '+b.length+'. Repetition suggests a preference but cannot establish ownership or satisfaction.';
+const lines=repeats.map(g=>[g[0].shop,desc(g[0]),g.length+' orders',money(med(g.map(r=>r.total)))+' median',g.length>=4?'Frequent':'Repeated'].join(' · '));
+view.innerHTML=head('My shopping profile')+'<div class="flex"><p>Compare recent orders with the preceding group.</p><select id="window" aria-label="Group size">'+options([10,20,50,100],recent)+'</select></div><div class="grid gap"><section><h2>Where you return</h2><p class="small">Blue shows recent orders. Gray shows previous orders. Counts share a scale of '+recent+'.</p><div class="compare">'+top.map(g=>'<button class="rank" data-shop="'+esc(g[0].shop)+'"><span>'+esc(g[0].shop)+'</span><i class="track"><i style="width:'+100*g.length/recent+'%"></i><i style="width:'+100*count(b,g[0])/recent+'%"></i></i><b>'+g.length+' / '+(b.length?count(b,g[0]):'—')+'</b></button>').join('')+'</div><p class="notice">'+note+'</p><button id="export" class="primary">Download profile (.md)</button></section><section><h2>Repeat purchases</h2><p>Same platform, shop, item, variant and quantity. Four or more matches count as frequent. Unknown and mixed baskets stay out.</p>'+ (lines.slice(0,10).map((l,i)=>'<div class="total"><button class="plain" data-ref="'+repeats[i][0].ref+'">'+esc(l)+'</button></div>').join('')||'<p>No repeated item with enough detail yet.</p>')+'<small>'+d.filter(r=>!eligible(r)).length+' orders without comparable item detail.</small></section></div>';
+$('window').onchange=e=>{recent=+e.target.value;go(1)};
+$('export').onclick=()=>{let md=['# Cart Compass · '+(local?'Local import':'Fictional demo')+' · '+platform,d.length+' completed orders · '+money(med(d.map(r=>r.total)))+' median order',note,'## Top shops · recent / previous',...top.map(g=>g[0].shop+' · '+g.length+' / '+(b.length?count(b,g[0]):'unknown')),'## Comparable orders · 2–3 repeated, 4+ frequent',...lines,'Review before sharing. No spending authority.'];save('Shopping-profile.md',md.map(s=>s.replace(/[<>\[\]]/g,'').replace(/[\r\n]/g,' ')).join('\n\n'),'text/markdown')}}
+function explorer(query=''){
+view.innerHTML=head('Order explorer')+'<div class="flex filters"><label class="wide">Shop, item or #reference<input id="query" type="search" placeholder="Search in English or Chinese"></label><label>Status<select id="status">'+options(['All','completed','cancelled','refunded','partial','pending'],'All')+'</select></label><label>Minimum ¥<input type="number" min="0" step=".01" id="low"></label><label>Maximum ¥<input type="number" min="0" step=".01" id="high"></label></div><div class="bar"><span id="found" role="status"></span><button id="reset">Clear filters</button></div><div class="list" id="results"></div><div class="bar"><button id="prev">← Previous</button><span id="page"></span><button id="more">Next →</button></div>';
+$('query').value=query;let page=0;
+function draw(){let q=$('query').value.toLowerCase().trim(),s=$('status').value,m=by(platform).filter(r=>(s==='All'||r.status===s)&& (q.startsWith('#')?r.ref===Number(q.slice(1)):[r.shop,r.product,r.variant].join(' ').toLowerCase().includes(q))&&r.total>=Math.round(100*+$('low').value)&&(!$('high').value||r.total<=Math.round(100*+$('high').value))),n=Math.max(1,Math.ceil(m.length/20));
+$('found').textContent=m.length+' orders · '+money(sum(m.filter(r=>r.status==='completed').map(r=>r.total)))+' completed';
+$('results').innerHTML=m.slice(20*page,20*page+20).map(r=>'<details><summary><span>'+money(r.total)+'</span>'+esc(r.shop)+'<small>#'+r.ref+' · '+esc(r.date||'Undated')+' · '+r.platform+' · '+r.status+' · '+esc(desc(r))+'</small></summary>'+(eligible(r)&&r.status==='completed'?'<button data-ref="'+r.ref+'">Compare this basket</button>':'')+'<div></div></details>').join('')||'<p class="notice">No matches. Try a broader search.</p>';
+$('results').querySelectorAll('details').forEach((e,i)=>e.ontoggle=()=>{e.lastElementChild.innerHTML=e.open?receipt(m[20*page+i]):''});$('page').textContent=(page+1)+' of '+n;$('prev').disabled=!page;$('more').disabled=page+1>=n}
+for(let id of ['query','status','low','high'])$(id).oninput=()=>{page=0;draw()};$('prev').onclick=()=>{page--;draw()};$('more').onclick=()=>{page++;draw()};$('reset').onclick=()=>{platform='All';go(2)};draw()}
+function advisor(initial){
+let g=groups(done().filter(eligible),key);view.innerHTML=head('Shopping advisor')+'<p class="lede">What would this same basket cost today?</p>';
+if(!g.length){view.innerHTML+='<p class="notice">Choose a platform with a named item in a completed order.</p>';return}
+view.innerHTML+='<label class="gap">Historical basket<select id="basket">'+g.map((a,i)=>'<option value="'+i+'" '+(initial&&key(initial)===key(a[0])?'selected':'')+'>'+esc(a[0].platform+' · '+a[0].shop+' · '+desc(a[0]))+'</option>').join('')+'</select></label><div class="grid gap"><section><h2>Today’s offer</h2><p>Enter prices in yuan for the full quantity. Include each fee or coupon once.</p><div class="flex">'+['Items','Discounts','Delivery','Packing'].map((k,i)=>'<label>'+k+' ¥<input id="f'+i+'" type="number" step=".01" min="0" inputmode="decimal"></label>').join('')+'</div><div id="verdict" aria-live="polite"></div><small>Historical totals may include different fees. Check availability, returns and final checkout before deciding. Skipping the purchase is always an option.</small></section><aside id="offer"></aside></div>';
+function update(){let a=g[+$('basket').value],r=a[0],v=[0,1,2,3].map(i=>$('f'+i).value),[subtotal,discount,shipping,packing]=v.map(x=>Math.round(100*+x)),total=subtotal-discount+shipping+packing,base=med(a.map(x=>x.total)),diff=total-base;
+if(v.some(x=>!/^\d{1,8}(\.\d{1,2})?$/.test(x))||total<0){$('verdict').textContent='Check the four amounts. Use nonnegative values with up to two decimal places and a nonnegative total.';$('offer').innerHTML='';return}
+$('offer').innerHTML=receipt({...r,status:'estimate',date:'Based on',subtotal,discount,packing,shipping,total});$('verdict').innerHTML='<div class="notice"><h3>'+(!diff?'Matches the median':money(Math.abs(diff))+(diff>0?' above':' below')+' the median')+'</h3>'+money(base)+' historical median · '+a.length+' comparable order'+(a.length===1?' (weak evidence)':'s')+'. '+(diff>0?'Check another seller or wait.':'Check the same variant at checkout.')+'</div>'}
+function reset(){let r=g[+$('basket').value][0];[r.subtotal??r.total,r.subtotal==null?0:r.discount??0,r.subtotal==null?0:r.shipping??0,r.subtotal==null?0:r.packing??0].forEach((x,i)=>{$('f'+i).value=(x/100).toFixed(2);$('f'+i).oninput=update});update()}
+$('basket').onchange=reset;reset()}
+function go(n,arg){active=n;$('source').textContent=(local?'Local import':'Fictional demo')+' · '+data.length+' orders';$('tabs').innerHTML=tabs.map((s,i)=>'<button data-tab="'+i+'" '+(i===n?'aria-current="page"':'')+'>'+s+'</button>').join('');[overview,profile,explorer,advisor,guide][n](arg);if($('platform'))$('platform').onchange=e=>{platform=e.target.value;go(n)}}
+document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let x=b.dataset;if(x.tab!=null)go(+x.tab);else if(x.shop!=null)go(2,x.shop);else if(x.ref)go(3,data.find(r=>r.ref===+x.ref));else return;view.focus({preventScroll:true});window.scrollTo(0,0)});
+$('import').onclick=()=>go(4);
+const exampleCSV=headers+'\nEle.me,e1,,completed,Harbour Rice,Ginger chicken rice,Regular,1,40.00,42.00,6.00,3.00,1.00\nTaobao,t1,,completed,Loom Studio,Linen shirt,Navy / M,1,166.00,169.00,3.00,0,0\n';
+const fields='订单号 订单提交时间 订单状态 店铺名称 商品名称 商品链接 型号款式 商品数量 商品金额 实付金额 运费'.split(' ');
+function check(ok,msg){if(!ok)throw Error(msg)}
+function price(s){s=String(s).replace(/^[¥￥]/,'').replace(/^(\d{1,3}(,\d{3})+)(?=\.|$)/,v=>v.replaceAll(',',''));check(/^\d{1,8}(\.\d{1,2})?$/.test(s),'Invalid CNY amount');return Math.round(Number(s)*100)}
+function count(s){check(/^[1-9]\d{0,5}$/.test(s),'Invalid quantity');return Number(s)}
+function date(s){if(!s)return '';let t=s.slice(0,10);check(/^\d{4}-\d\d-\d\d$/.test(t)&&Number.isFinite(Date.parse(t))&&new Date(t).toISOString().slice(0,10)===t,'Use YYYY-MM-DD');return t}
+function csv(text){
+let result=[],row=[],cell='',quote=false;
+for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'){if(quote&&text[i+1]==='"'){cell+='"';i++}else quote=!quote}
+else if(!quote&&[',','\r','\n'].includes(c)){row.push(cell.trim());cell='';if(c!==','){if(row.some(Boolean))result.push(row);row=[]}}
+else cell+=c}
+check(!quote,'Unclosed CSV quote');row.push(cell.trim());if(row.some(Boolean))result.push(row);
+check(result.shift()?.join(',')===headers,'Use the exact CSV template header');return result.map((a,i)=>{try{
+check(a.length===13,'Expected 13 columns');let [platform,id,day,status,shop,product,variant,q,p,...rest]=a;
+check([T,E].includes(platform)&&id&&shop,'Missing platform, key or shop');check(['completed','cancelled','pending','refunded','partial'].includes(status),'Unknown status');
+let [subtotal,discount,shipping,packing]=rest.map(v=>v===''?null:price(v)),total=price(p);
+if(!rest.includes(''))check(subtotal-discount+shipping+packing===total,'Amounts do not balance');
+return {platform,id,date:date(day),status,shop,product,variant,qty:count(q),total,subtotal,discount,shipping,packing}
+}catch(e){throw Error('Row '+(i+2)+' · '+e.message)}})}
+async function workbook(f){
+const buf=await f.arrayBuffer(),v=new DataView(buf),u16=i=>v.getUint16(i,true),u32=i=>v.getUint32(i,true),bytes=new Uint8Array(buf),decode=a=>new TextDecoder('utf-8',{fatal:true}).decode(a);
+let end=bytes.length-22;while(end>=0&&end>bytes.length-65560&&u32(end)!==0x06054b50)end--;
+check(end>=0&&u32(end)===0x06054b50&&u16(end+10)<1024,'Invalid workbook');let pos=u32(end+16),files=new Map;
+for(let i=0;i<u16(end+10);i++){check(u32(pos)===0x02014b50,'Invalid archive');let n=u16(pos+28),path=decode(bytes.slice(pos+46,pos+46+n));files.set(path,[u32(pos+42),u32(pos+20),u32(pos+24),u16(pos+10)]);pos+=46+n+u16(pos+30)+u16(pos+32)}
+const tags=(n,t)=>Array.from(n.getElementsByTagNameNS('*',t));
+async function xml(path){
+check(files.has(path),'Missing worksheet');let [at,size,length,method]=files.get(path);check(length<16000000&&[0,8].includes(method),'Unsupported or oversized sheet');let start=at+30+u16(at+26)+u16(at+28),body=bytes.slice(start,start+size);
+if(method===8){let reader=new Blob([body]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(),out=new Uint8Array(length),offset=0;while(true){let {done,value}=await reader.read();if(done)break;check(value.length+offset<=length,'Invalid sheet size');out.set(value,offset);offset+=value.length}body=out}
+let t=decode(body);check(!/<!DOCTYPE|<!ENTITY/i.test(t),'Unsupported XML');let doc=new DOMParser().parseFromString(t,'application/xml');check(!tags(doc,'parsererror').length,'Invalid sheet XML');return doc}
+const string=n=>tags(n,'t').map(t=>t.textContent).join('');
+let strings=files.has('xl/sharedStrings.xml')?tags(await xml('xl/sharedStrings.xml'),'si').map(string):[];
+let sheet=await xml('xl/worksheets/sheet1.xml');check(!tags(sheet,'f').length,'Use a values-only export');
+let arr=tags(sheet,'row').map(row=>{let a=Array(11).fill('');for(let c of tags(row,'c')){let col=c.getAttribute('r')?.match(/^[A-Z]+/)?.[0];check(/^[A-K]$/.test(col),'Export just the 11 columns');let type=c.getAttribute('t'),s=tags(c,'v')[0]?.textContent||'';if(col==='A'&&s&&(!type||type==='n'))throw Error('Keep order IDs as text');a[col.charCodeAt(0)-65]=(type==='s'?strings[+s]:type==='inlineStr'?string(c):s).trim()}return a}).filter(a=>a.some(Boolean));
+check(arr.shift()?.join(' ')===fields.join(' '),'Expected the 11 Taobao fields on Sheet 1');
+let orders=[],r,states={'交易成功':'completed','交易关闭':'cancelled','卖家已发货':'pending','买家已付款':'pending','支付失败，钱款将会退回':'cancelled','退款成功':'refunded','部分退款':'partial'};
+for(let [i,a] of arr.entries()){try{let [id,day,status,shop,product,,variant,q,,p,fee]=a;check(product,'Missing item');if(id){check(/^\d+$/.test(id)&&day&&shop&&Object.hasOwn(states,status),'Check order key, date, shop and status');if(/^\d{5}(\.\d+)?$/.test(day))day=new Date((Math.floor(+day)-25569)*86400000).toISOString();
+r={platform:T,id,date:date(day),status:states[status],shop,product,variant,qty:count(q),total:price(p),shipping:fee?price(fee):null};orders.push(r)}
+else{check(r&&![day,status,shop,p,fee].some(Boolean),'Ambiguous continuation');r.product+=' / '+product;r.variant=[r.variant,variant].filter(Boolean).join(' / ');r.qty+=count(q);r.multi=true}
+}catch(e){throw Error('Row '+(i+2)+' · '+e.message)}}return orders}
+async function readFiles(files){
+check(files.length&&files.length<=30&&sum(files.map(f=>f.size))<=25000000,'Choose up to 30 files totaling at most 25 MB');let next=[],seen=new Set;
+for(let f of files){check(/\.(xlsx|csv)$/i.test(f.name),'Use CSV or XLSX');let arr=/\.xlsx$/i.test(f.name)?await workbook(f):csv(new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer()));check(arr.length,'No orders in file');
+for(let r of arr){let k=r.platform+'|'+r.id;check(!seen.has(k),'Duplicate order key on '+r.platform+'. Remove overlapping exports.');seen.add(k);delete r.id;next.push(r)}}
+check(next.length<=30000,'Limit each import to 30,000 orders');if(next.every(r=>r.date))next.sort((a,b)=>b.date.localeCompare(a.date));next.forEach((r,i)=>r.ref=i+1);return next}
+function guide(){
+view.innerHTML='<h1>Bring your own orders</h1><p class="lede">Your files stay in this tab. Importing replaces the current history. Reload to return to the fictional demo.</p><div class="grid gap"><section><h2>Import locally</h2><label>Taobao Excel or template CSV · select files together<input id="files" type="file" accept=".csv,.xlsx" multiple></label><p class="small">Up to 25 MB and 30,000 orders. Use one platform at a time if only one has dates. With missing dates, arrange files and rows newest first.</p><div class="flex"><button class="primary" id="load">Load history</button><button id="template">CSV template ↓</button><button id="restore">Reset demo</button></div><p id="message" role="alert"></p><p class="notice">Keep names, phone numbers, addresses, tracking data and payment details out. Review the profile before sharing it. This tool cannot sign in or buy anything.</p><h3>Prepare your file</h3><details open><summary>Ele.me · 淘宝闪购</summary><div class="steps"><p>Open 订单 (Orders) → 全部 (All). Scroll to the end and note the coverage message.</p><p>Replace the example rows. Assign a unique key per order. Copy shop, quantity 共…件 and the displayed basket total once. Leave the product blank for mixed baskets or pictures alone.</p><p>Use completed for 已送达 and cancelled for 已取消. Check 退款 separately. Mark full refunds as refunded and partial ones as partial.</p></div></details><details><summary>Taobao · 淘宝</summary><p>In 已买到的宝贝 open 全部订单 and export small, non-overlapping batches. Keep these first-sheet columns in order and leave out logistics.</p><p>'+fields.join(' · ')+'</p><p>Keep order IDs as text. Continuation items have blank order fields. Use values only. URLs are discarded. Check refunds separately before relying on a price.</p></details><details><summary>CSV · both platforms</summary><p>Use UTF-8. Keep the header. One row per order. Use Taobao or Ele.me, a unique key, optional YYYY-MM-DD, completed, pending, cancelled, partial or refunded, shop, optional product and variant, positive quantity and total in yuan. The last four columns are optional. A blank means unknown. Use zero for a known free charge.</p></details></section><section><div class="tag">Field guide / 01–05</div><h2>Shop with evidence</h2><div class="steps"><p>Compare your recent shops with earlier orders. Choose the right recipient and purpose before inferring a preference.</p><p>Match the exact branch, size, pack, condition and quantity. Check alternatives and the option to wait.</p><p>Compare the full delivered total with your median. Verify coupon limits, fees and return terms at checkout.</p><p>Stop before submitting or paying. A recommendation never authorizes a purchase.</p><p>After delivery, record fit or satisfaction. Verify credits and refunds before treating the order as a benchmark.</p></div><h3>Try this with an AI assistant</h3><p>Share only the profile excerpts you choose.</p><blockquote>Use these comparable orders to assess my offer. Show the delivered total, difference from the median, one alternative and the strongest reason to wait. Flag missing evidence. Do not buy.</blockquote><a href="https://github.com/jtcorthorn/cart-compass/blob/main/PLAYBOOK.md" target="_blank" rel="noreferrer">Read the full playbook ↗</a></section></div>';
+$('template').onclick=()=>save('cart-compass.csv',exampleCSV,'text/csv');
+$('restore').onclick=()=>{data=demo();local=false;platform='All';go(0)};
+$('load').onclick=async()=>{let b=$('load'),msg=$('message');b.disabled=true;msg.textContent='Reading locally…';try{let next=await readFiles([...$('files').files]);if(!b.isConnected)return;data=next;local=true;platform='All';go(0);window.scrollTo(0,0)}catch(e){msg.textContent='Import stopped. '+e.message+'. Current history retained.';msg.className='neg'}finally{b.disabled=false}}}
+go(0)
+</script></body></html>
