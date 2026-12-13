@@ -1,10 +1,18 @@
-# Cart Compass
+# Cart Compass · Your AI personal shopper
 
-Your shopping history, turned into better decisions.
+[Try the demo](https://jtcorthorn.github.io/cart-compass/) · [Read the playbook](PLAYBOOK.md) · [Get the CSV](orders.csv) · [Privacy](PRIVACY.md)
 
-[Open the interactive demo](https://jtcorthorn.github.io/cart-compass/) · [Shopping playbook](PLAYBOOK.md) · [CSV template](orders.csv) · [Privacy](PRIVACY.md)
+Make a useful request in plain language. Let an assistant compare real options, handle the details you authorize and check what happened. Use the local dashboard to explore history, correct preferences and draft a week of meals.
 
-Try **Next receipt** to see how fees and discounts change an order. Open **My Profile** to compare recent and earlier shops. Select a repeat purchase and enter a new offer in **Shopping Advisor**. The demo has 72 fictional orders across Taobao and Ele.me.
+## Your first five minutes
+
+1. Open **Secret Santa**. Set a ¥50 limit, review the notebook and simulate the receipt. Try the office shirt or dinner with a different limit.
+2. Open **My Profile**. Correct the six notes. In **Orders & Returns**, exclude gifts and unsuitable purchases. Use **Order Explorer** to search and **Shopping Advisor** to compare checkout totals.
+3. In **Meal Planner**, select dishes, set a weekly budget and enter any known targets. Expand **Other intake** to include breakfast or snacks. Rebuild, swap a meal and prepare a search brief.
+4. Open **Return a pair** and follow the two parcels to settlement. The sample slips are deliberately invalid.
+5. Open **Playbook**, save the assistant instructions and give them to an assistant you trust. Add a specific request. For live work use an authorized signed-in browser and verify what the assistant can actually access.
+
+The HTML runs locally with 72 fictional orders, illustrative offers and deterministic matching. It contains no AI service or live marketplace connection. A saved brief is plain text. Review it before sharing. Reloading or replacing history clears your edits. Download the profile or menu to keep a private copy.
 
 ## Use it offline
 

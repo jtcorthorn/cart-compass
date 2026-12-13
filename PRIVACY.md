@@ -7,3 +7,5 @@ Visiting the hosted page makes a normal request to GitHub Pages. Following a lin
 The app replaces the current dataset on successful import. Reset Demo or reload to restore the example. The template and offline app downloads contain only demo data. An exported Markdown profile can contain real store names, products and amounts. Keep it private and review it before sharing. Do not put an export, screenshot, private profile or login information in an issue or pull request.
 
 Use fictional examples for bug reports. Never share verification codes, cookies, shipping addresses or payment information.
+
+Profile notes, exclusions and meal edits live in this tab. Exported menus, profiles and search briefs can include personal preferences or goals. A brief can include all six notes for personal searches. Review and redact every download before sending it to an assistant. Gift briefs omit personal notes. No live authentication, order submission or payment occurs inside this app.
