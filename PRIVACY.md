@@ -9,3 +9,8 @@ The app replaces the current dataset on successful import. Reset Demo or reload 
 Use fictional examples for bug reports. Never share verification codes, cookies, shipping addresses or payment information.
 
 Profile notes, exclusions and meal edits live in this tab. Exported menus, profiles and search briefs can include personal preferences or goals. A brief can include all six notes for personal searches. Review and redact every download before sending it to an assistant. Gift briefs omit personal notes. No live authentication, order submission or payment occurs inside this app.
+
+## My week
+
+Open [My week](https://jtcorthorn.github.io/cart-compass/#week) or select **My week** in index.html. Press **Mark eaten** on Monday lunch. Expect 1 / 14. Switch days and return, then undo or clear checks. The fixed fictional week stores only checked slot numbers in browser storage when available. Planner edits and imported orders stay separate. Prices are fictional and macros are estimates.
+

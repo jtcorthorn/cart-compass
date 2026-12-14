@@ -141,3 +141,8 @@ Record receipt totals and direct feedback. For a return, check the exact item, r
 **After delivery**
 
 > I am sharing direct feedback about this specific variant. Update the recommendation for this use only. Keep returns, gifts and unresolved refunds out of positive examples.
+
+## My week
+
+Open [My week](https://jtcorthorn.github.io/cart-compass/#week) or select **My week** in index.html. Press **Mark eaten** on Monday lunch. Expect 1 / 14. Switch days and return, then undo or clear checks. The fixed fictional week stores only checked slot numbers in browser storage when available. Planner edits and imported orders stay separate. Prices are fictional and macros are estimates.
+

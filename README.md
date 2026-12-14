@@ -4,6 +4,12 @@
 
 Make a useful request in plain language. Let an assistant compare real options, handle the details you authorize and check what happened. Use the local dashboard to explore history, correct preferences and draft a week of meals.
 
+## My week
+
+Open [My week](https://jtcorthorn.github.io/cart-compass/#week) or select **My week** in index.html. Press **Mark eaten** on Monday lunch. Expect 1 / 14. Switch days and return, then undo or clear checks. The fixed fictional week stores only checked slot numbers in browser storage when available. Planner edits and imported orders stay separate. Prices are fictional and macros are estimates.
+
+[Download ZIP](https://github.com/jtcorthorn/cart-compass/releases/latest/download/cart-compass.zip) and extract before opening index.html. To install from the live site use Add to Home Screen or Install in a supported browser. Open online first and reload before going offline. The cached app contains only sample data. Try a different weekday to compare training and rest meals. The compass icons are original artwork.
+
 ## Your first five minutes
 
 1. Choose **Dinner**. Compare the post-workout bowl with a lower budget. Review fees and approve a simulated order. Try **Gift**, **Style** and **Returns** to change a brief or save two fictional pickup slips.
