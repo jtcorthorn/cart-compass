@@ -144,5 +144,5 @@ Record receipt totals and direct feedback. For a return, check the exact item, r
 
 ## My week
 
-Open [My week](https://jtcorthorn.github.io/cart-compass/#week) or select **My week** in index.html. Press **Mark eaten** on Monday lunch. Expect 1 / 14. Switch days and return, then undo or clear checks. The fixed fictional week stores only checked slot numbers in browser storage when available. Planner edits and imported orders stay separate. Prices are fictional and macros are estimates.
+Open [My week](https://jtcorthorn.github.io/cart-compass/#week) or select **My week** in index.html. Enter demo PIN **1234**, choose Monday, set lunch to **Eaten** and enter **40.50**. Expect **1 / 14** and **¥40.50**. Copy the Chinese dish name, switch days, lock and reopen. Clear entries to reset. The demo lock provides no security. Fictional meal statuses and payments persist locally across weeks, separate from planner edits and imported orders.
 
